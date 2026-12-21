@@ -12,9 +12,11 @@ Launch with Space. Tap W or Up to climb and S or Down to dive. Release to level 
 
 ## Unreal Engine 5.8
 
-Install the engine and a compatible C++ toolchain separately. Build the PaperFlightEditor Development target, then run PaperFlight.uproject in standalone game mode. On Mac, run `bash Play.command` from the repo. Set UE_ROOT if your engine install lives elsewhere. Rebuild the target after editing C++. This is a source project for editor standalone play. No cooked engine or packaged game is included.
+Install the engine and a compatible C++ toolchain separately. Build the PaperFlightEditor Development target, then run PaperFlight.uproject in standalone game mode with -AssetGatherAll=false. On Mac, run `bash Play.command` from the repo. Set UE_ROOT if your engine install lives elsewhere. Rebuild the target after editing C++. This is a source project for editor standalone play. No cooked engine or packaged game is included.
 
 Pass `-FlightDemo` with standalone -game for an automated 24-step-per-second simulation that saves six test images in Saved and exits. The optional -FlightCapture writes every frame and requires additional disk space.
+
+Run `python3 Tools/check.py` to check the level data, soundtrack and ring placement.
 
 ## Make your own route
 

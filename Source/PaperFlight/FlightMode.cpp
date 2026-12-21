@@ -23,6 +23,8 @@ AFlightMode::AFlightMode(){HUDClass=AFlightHUD::StaticClass();DefaultPawnClass=n
 
 void AFlightHUD::BeginPlay(){
  Super::BeginPlay();
+ // HUD actors default to hidden. The flight meshes share this actor.
+ SetActorHiddenInGame(false);
  auto* W=GetWorld();
  Lens=W->SpawnActor<ACameraActor>();
  Lens->GetCameraComponent()->SetConstraintAspectRatio(false);
